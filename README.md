@@ -4,8 +4,8 @@ Web estática personal publicada mediante Git y Alwaysdata.
 
 ## Clonar la web
 
-Registra tu clave pública en Alwaysdata y usa:
-`git clone alwaysdata:repos/web.git`.
+Registra tu clave pública en GitHub y usa
+`git clone git@github.com:curropruebas2005/web.git`.
 
 ## Publicar
 
